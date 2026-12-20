@@ -1,0 +1,10 @@
+Sample run (2 students)
+Student 1: R101, Asha, marks 90 85 88 92
+Student 2: R102, Ravi, marks 70 75 80 65
+Asha total 355, percentage 88.75%, grade B
+Ravi total 290, percentage 72.50%, grade C
+Class topper: Asha (88.8%)
+Lowest scorer: Ravi (72.5%)
+Subject averages: (80.0, 80.0, 84.0, 78.5)
+Students passing all subjects: 2
+Ranked tuple: (('Asha', 88.75), ('Ravi', 72.5))

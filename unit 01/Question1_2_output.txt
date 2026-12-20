@@ -1,0 +1,30 @@
+Sample run
+Enter a paragraph: Madam likes level 123!
+Enter a password: HelloWorld9!
+
+--- TEXT REPORT ---
+Word Count: 4
+Sentence Count: 1
+Uppercase: 1
+Lowercase: 14
+Digits: 3
+Special Symbols: 1
+Spaces: 3
+
+Palindrome Words:
+madam
+level
+
+Reversed Words:
+madaM sekil level !321
+
+Masked Preview:
+Mad*******************
+
+--- PASSWORD REPORT ---
+Password Strength: 5 /5
+PASS - At least 10 characters
+PASS - Mixed uppercase/lowercase
+PASS - Contains a digit
+PASS - Contains a symbol
+PASS - Contains no spaces
