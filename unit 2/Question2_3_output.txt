@@ -1,0 +1,6 @@
+Sample calculation history
+Addition: 12 + 8 = 20
+Division: 12 / 3 = 4
+Square root: sqrt(81) = 9
+Natural log: ln(2.71828) approximately 1
+Audit: calculation attempt completed after each operation.
