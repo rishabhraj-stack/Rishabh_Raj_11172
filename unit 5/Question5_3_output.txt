@@ -1,0 +1,18 @@
+12-MONTH BUSINESS DATA
+ Month  Revenue  Expenses  Ad_Spend  Profit
+  Jan   120000     82000      9000   38000
+  Feb   128000     85000      9500   43000
+  Mar   135000     88000     11000   47000
+  Apr   132000     90000     10000   42000
+  May   145000     94000     12000   51000
+  Jun   151000     97000     12500   54000
+  Jul   158000    101000     13000   57000
+  Aug   162000    103000     13500   59000
+  Sep   155000     99000     12800   56000
+  Oct   171000    108000     14500   63000
+  Nov   180000    112000     15000   68000
+  Dec   195000    118000     16500   77000
+
+Annual revenue: 1832000 | Annual expenses: 1177000 | Annual profit: 655000
+
+Saved dashboard.png
