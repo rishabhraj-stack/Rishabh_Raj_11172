@@ -1,0 +1,5 @@
+MONTHLY PAYROLL REPORT
+E101 | Aarav | IT | Salary: Rs. 41,000.00
+E102 | Diya | Library | Salary: Rs. 15,000.00
+E103 | Kabir | Research | Salary: Rs. 9,000.00
+Total monthly expenditure: Rs. 65,000.00

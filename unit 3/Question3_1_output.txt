@@ -1,0 +1,7 @@
+Sample run
+Created account 123456 for Asha with balance Rs. 5000.00
+Deposited Rs. 1000.00
+Transferred Rs. 500.00 to account 654321
+Account Asha balance: Rs. 5500.00
+Account Ravi balance: Rs. 1500.00
+Overdraft attempt: Insufficient funds; overdraft is not allowed.
